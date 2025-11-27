@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="blackjack.css" rel="stylesheet"> 
+    </head>
+
+
+    <body>
+
+
+            <div id = "HighestScore" class= "HighestScore">Highest Score: </div>
+
+
+            <div class="mesa">
+
+                <p class = "nombre" id="nombre"></p>
+                <p class= "result" id="result"></p>
+
+                <div class="Jugadores">
+
+                    <div class="playerSection">
+                        <h3 id = "TextoTuCarta">Tu Carta</h3>
+                        <article id= "CartitaPlayer" class= "card your">
+                            <h2 id="player"></h2>
+                        </article>
+                        <h3 class= "cartasplayer" id="cartasPlayer">Cartas: </h3>
+
+                        
+                        <p id="SacaAs" class="none SacaAs">Elige valor del AS</p> 
+                        <div id ="SacaAsBotones" class = "none SacaAsBotones">
+                            <button id = "Vale1" class= "MasChillButton">
+                             Vale 1
+                            </button>
+                            <button id = "Vale10" class= "MasChillButton">
+                                Vale 10
+                            </button>
+                        </div>
+
+                        <p id="sumaPlayer">Suma:</p>
+                    </div> 
+
+
+                    <div class="dealerSection">
+                        <h3>Carta Dealer</h3>
+                            <article id= "CartitaDealer" class="card dealer" >
+                                <h2 id="dealer"></h2>
+                            </article>
+                        
+                        <h3 id="cartasDealer">Cartas: </h3>
+                        <p id="sumaDealer">Suma Dealer:</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <p class = "rounds" id="rounds">Rounds: </p>
+
+
+            <div id = "BotonesApuesta" class="BotonesApuesta">
+                
+                <div class="Apuesta" id="ocultar" hidden="false">
+                    <input class="Input" placeholder = "Escriba su apuesta" type="text" id="TextoApuesta" >
+                    <button onclick="apuesta()" id="BotonApuesta">APOSTAR</button>
+                </div>
+
+                <div class ="botones">
+                    <button onclick="givecard()">Give Card</button>
+                    <button onclick="GiveUp()">Give Up</button>
+                    <button onclick="restart()">Nueva Apuesta</button>
+                </div>
+            </div>
+
+            
+            <script src="blackjack.js"></script>
+    </body> 
+
+
+
+
+</html> 
